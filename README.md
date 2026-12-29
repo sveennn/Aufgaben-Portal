@@ -49,6 +49,10 @@ Das **Label** ordnet die Aufgabe einem Bereich wie Lager, Garten oder Do-It zu. 
 | --- | --- | --- |
 | bis 10 Uhr | bis 12 Uhr | bis 19 Uhr |
 
+## Entwicklung mit Power Fx und Copilot
+
+Beim Entwickeln von Foto Portal und MemoBoard habe ich Microsoft Copilot als KI-Assistenten eingesetzt und mir parallel Power Fx selbst beigebracht. Mit der Erfahrung aus mehreren Projekten setze ich heute viele Formeln und Teile der App-Logik selbst um. Copilot hilft mir, wenn ich bei einer Umsetzung feststecke oder eine Power-Fx-Funktion noch nicht kenne.
+
 ---
 
 Die Screenshots stammen aus den beiden Power Apps. Die Formularansichten kombinieren Ausschnitte aus mehreren Scrollpositionen. Namen und vertrauliche Bemerkungen sind verpixelt. Dieses Repository dokumentiert die Bedienung und enthält keine App-Exporte oder Zugangsdaten.
