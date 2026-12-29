@@ -2,6 +2,8 @@
 
 **Tagesaufgaben im Team koordinieren · Microsoft Power Apps**
 
+Ich habe das Aufgaben-Portal im Auftrag des Geschäftsführers eigens für das Verkaufsteam am Standort Arbon entwickelt.
+
 Wenn bei einem Rundgang ein Regal aufgefüllt werden muss, lässt sich die Stelle im **Foto Portal** fotografieren und als Aufgabe erfassen. Das **MemoBoard** zeigt am Desktop, wer die Aufgabe übernimmt, bis wann sie fällig ist und ob sie erledigt wurde.
 
 ## Funktionen und Ablauf
@@ -51,7 +53,7 @@ Im Detail lässt sich festhalten, wer eine Aufgabe bearbeitet. Dort kann das Tea
 
 Ich habe Foto Portal und MemoBoard für den Ablauf im Team entwickelt. Dazu gehörten die Erfassung mit Foto, die Zuordnung über Labels und die Darstellung der Fristen und Zuständigkeiten.
 
-Beim Entwickeln habe ich mir Power Fx selbst beigebracht. Heute schreibe ich viele Formeln und Teile der App-Logik selbst. Microsoft Copilot hat mich bei konkreten Power-Fx-Fragen unterstützt. Für die GitHub-Dokumentation habe ich Codex genutzt.
+Beim Entwickeln habe ich mir Power Fx selbst beigebracht. Heute schreibe ich viele Formeln und Teile der App-Logik selbst. Microsoft Copilot hat mich bei konkreten Power-Fx-Fragen unterstützt.
 
 ## Projektstand
 
