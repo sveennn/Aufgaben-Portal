@@ -8,29 +8,37 @@ Wenn bei einem Rundgang ein Regal aufgefüllt werden muss, lässt sich die Stell
 
 ### Foto Portal · Aufgaben unterwegs erfassen
 
-| Einstieg | Neue Aufgabe |
-| --- | --- |
-| <img src="bilder/start.jpg" width="260" alt="Startbildschirm mit Foto- und Aufgabenfunktionen"> | <img src="bilder/aufgabe.jpg" width="260" alt="Formular mit Auftrag, Bemerkung, Foto, Label, Farbe und Ersteller"> |
+| Einstieg | Neue Aufgabe | Aufgabenliste |
+| --- | --- | --- |
+| <img src="bilder/start.jpg" width="230" alt="Startbildschirm mit Foto- und Aufgabenfunktionen"> | <img src="bilder/aufgabe.jpg" width="230" alt="Formular mit Auftrag, Bemerkung, Foto, Label, Farbe und Ersteller"> | <img src="bilder/bereich.jpg" width="230" alt="Mobile Aufgabenliste mit Bereichsfiltern und Aufgabenkarten"> |
 
 1. **Aufgabe erstellen** öffnen und im Feld **Auftrag** kurz festhalten, was zu tun ist. Unter **Bemerkung** können beispielsweise Gang und Regal ergänzt werden.
 2. Über **Foto hinzufügen** die Stelle dokumentieren. Ein **Label** ordnet die Aufgabe einem Bereich zu. Farbe und Ersteller lassen sich beim Erfassen eintragen.
 3. Unter **Aufgaben anzeigen** die eigene Abteilung auswählen. **Alle anzeigen** hebt den Filter auf. Die Karten zeigen unter anderem Auftrag, Foto und Erstellungszeit.
 
-Über **Foto an Email** lässt sich ein Bild mit einer kurzen Notiz weitergeben. **Speichern & Schliessen** übernimmt die Notiz in die Nachricht. [Fotoansicht](bilder/mail.jpg) · [Notizfeld](bilder/notiz.jpg)
+Über **Foto an Email** lässt sich ein Bild mit einer kurzen Notiz weitergeben. **Speichern & Schliessen** übernimmt die Notiz in die Nachricht.
+
+| Fotoansicht vor dem Versand | Notiz zur E-Mail |
+| --- | --- |
+| <img src="bilder/mail.jpg" width="230" alt="Fotoansicht mit Schaltflächen für die Notiz und den E-Mail-Versand"> | <img src="bilder/notiz.jpg" width="230" alt="Eingabefeld für die Notiz zur Foto-E-Mail"> |
 
 ### MemoBoard · Tagesaufgaben am Desktop koordinieren
 
-| Neue Notiz | Labels verwalten |
-| --- | --- |
-| <img src="bilder/erfassen.jpg" width="520" alt="Leeres Desktop-Formular für eine Aufgabe mit Bemerkung und Bildanhang"> | <img src="bilder/labels.jpg" width="190" alt="Kategorien und Eingabefeld für ein neues Label"> |
-
 Die Seitenleiste zeigt die Zahl der Aufträge pro Label. Ein Klick auf einen Bereich filtert die Karten. Unter **Erledigte anzeigen** lassen sich abgeschlossene Aufgaben aufrufen.
 
+![MemoBoard-Übersicht mit Kategorien, Aufgabenkarten und farbigen Fristen](bilder/board.jpg)
+
 Im Detail lässt sich festhalten, wer eine Aufgabe bearbeitet. Dort kann das Team ein Bild ergänzen, Label und Farbe ändern, die Aufgabe erledigen oder drucken. Die Farben stehen für feste Fristen.
+
+![Detailansicht einer Aufgabe mit Zuständigkeit, Bildanhang, Label und Frist](bilder/details.jpg)
 
 | Rot | Gelb | Grün |
 | --- | --- | --- |
 | bis 10 Uhr | bis 12 Uhr | bis 19 Uhr |
+
+| Neue Notiz | Labels verwalten |
+| --- | --- |
+| <img src="bilder/erfassen.jpg" width="520" alt="Leeres Desktop-Formular für eine Aufgabe mit Bemerkung und Bildanhang"> | <img src="bilder/labels.jpg" width="190" alt="Kategorien und Eingabefeld für ein neues Label"> |
 
 ## Eingesetzte Technologien
 
